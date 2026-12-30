@@ -4,7 +4,7 @@ version := "0.1"
 //version := "3.2.9"
 
 resolvers += Resolver.sonatypeRepo("releases")
-scalaVersion := "2.12.14"
+scalaVersion := "2.12.21"
 //xscalaVersion := "2.13.6"
 val sparkVersion = "2.12"
 
@@ -21,7 +21,7 @@ libraryDependencies ++= Seq(
   "org.typelevel" %% "cats-core" % "2.6.1",
   "org.typelevel" %% "cats-effect-kernel" % "3.2.2",
   "org.typelevel" %% "cats-effect-std"    % "3.2.2",
-  "org.typelevel" %% "cats-effect"        % "3.2.2",
+  "org.typelevel" %% "cats-effect"        % "3.2.2"
 )
 
 //addCompilerPlugin("org.typelevel" %% "kind-projector" % "0.10.0")
