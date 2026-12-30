@@ -4,8 +4,6 @@ package underscore
 //import org.junit.Assert.assertEquals
 //import org.junit._
 
-import org.scalatest.FunSuite
-
 class Underscore {
 //  extends
 //} FunSuite {

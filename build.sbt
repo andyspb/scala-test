@@ -14,10 +14,11 @@ ThisBuild / shellPrompt := { state => Project.extract(state).currentRef.project 
 lazy val scalacheck = "org.scalacheck" %% "scalacheck" % "1.15.4"
 
 libraryDependencies ++= Seq(
+  "org.scalatest" %% "scalatest-funsuite" % "3.2.18" % Test,
   "org.apache.logging.log4j" % "log4j-jul" % "2.14.1",
   "org.apache.derby" % "derby" % "10.15.2.0",
   "net.sourceforge.htmlcleaner" % "htmlcleaner" % "2.24",
-  "org.apache.spark" % "spark-streaming_2.10" % "2.0.0",
+  "org.apache.spark" % "spark-streaming_2.10" % "2.0.0" excludeAll(ExclusionRule(organization = "org.scalatest")),
   "org.typelevel" %% "cats-core" % "2.6.1",
   "org.typelevel" %% "cats-effect-kernel" % "3.2.2",
   "org.typelevel" %% "cats-effect-std"    % "3.2.2",
